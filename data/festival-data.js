@@ -2,7 +2,7 @@
 window.FESTIVAL_META = {
   "source": "Nepali Patro",
   "sourceUrl": "https://nepalipatro.com.np/en/government-holiday",
-  "checkedAt": "2026-12-17T23:01:43Z",
+  "checkedAt": "2026-12-18T23:01:54Z",
   "calendarYear": 2083,
   "years": [
     2083
