@@ -1,14 +1,16 @@
 {
-  "source": "Hamro Patro",
-  "sourceUrl": "https://www.hamropatro.com/en/nepali-public-holidays",
-  "checkedAt": "2026-12-22T01:49:54Z",
+  "source": "Nepali Patro",
+  "sourceUrl": "https://nepalipatro.com.np/en/government-holiday",
+  "checkedAt": "2026-12-22T23:56:24Z",
   "calendarYear": 2083,
   "years": [
     2083
   ],
-  "recordCount": 45,
+  "recordCount": 46,
   "firstDate": "2026-04-14",
   "lastDate": "2027-04-06",
   "nextYearAvailable": false,
-  "csvSha256": "c70028bd94470019bde331da8296da46d7e5444bce0fd917e3363dd566e4ec76"
+  "fallbackUsed": true,
+  "retainedRecordCount": 45,
+  "csvSha256": "038f278526e049dd43e2ce9e483095e69643f5009699e5ffbe377d5e53b3194c"
 }
